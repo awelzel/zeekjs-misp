@@ -140,7 +140,7 @@ async function searchAttributes() {
     tags,
     to_ids: 1,
     eventid: eventIds,
-    type: attrTypes + ignoredAttrTypes,
+    type: attrTypes.concat(ignoredAttrTypes),
   };
 
   // Set "from" field to unix timestamp if attributes_search_interval is given.
